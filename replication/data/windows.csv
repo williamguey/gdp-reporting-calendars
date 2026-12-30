@@ -1,0 +1,37 @@
+iso3,source,label_first,label_last,start_mmdd_offset,end_mmdd_offset,evidence_class,evidence
+AUS,WDI 2026-12,1962,2025,07-01-1,06-30,Q,"IMF QNEA quarterly volumes, RMSE 0.000, labels 1962-2024; WDI printed editions 1999, 2001-2004, 2006-2017 (that of 1998 lists a calendar year); WDI metadata 2026"
+BGD,WDI 2026-12,1980,2025,07-01-1,06-30,P,"WDI printed editions 1998, 1999, 2001-2004, 2006-2017; South Asia Economic Focus Spring 2021 (PDF page 8); WDI metadata 2026"
+FSM,WDI 2026-12,1996,2025,10-01-1,09-30,O,"FSM FY2018 Economic Review, RMSE 0.02; WDI printed editions 2014-2017; WDI metadata 2026"
+HTI,WDI 2026-12,1980,2025,10-01-1,09-30,O,"IHSI Comptes economiques en 2020, Table 3, RMSE 0.000; WDI printed editions 1998, 1999, 2001-2004, 2006-2017; WDI metadata 2026"
+IND,WDI 2026-12,1980,2025,04-01,03-31+1,Q,"IMF QNEA quarterly volumes, zero error in labels 2012-2021 and 2023-2024; WDI printed editions 1998, 1999, 2001-2004, 2006-2017; WDI metadata 2026"
+IRN,WDI 2026-12,1980,2025,03-21,03-20+1,P,"WDI printed editions 1998, 1999, 2001-2004, 2006-2017; WDI metadata 2026"
+MHL,WDI 2026-12,2005,2025,10-01-1,09-30,O,"RMI Economic Review March 2024, RMSE 0.03; WDI printed editions 2014-2017; WDI metadata 2026"
+MMR,WDI 2026-12,1980,2025,04-01,03-31+1,O,"World Tables 1980 note a; WDI printed editions 1998, 1999, 2001-2004, 2006-2017; Myanmar Economic Monitor June 2024 (PDF page 11, table note 'April-March fiscal year'), RMSE 0.03. Current metadata state September 30, which these sources contradict"
+NPL,WDI 2026-12,1980,2025,07-15-1,07-14,P,"WDI printed editions 1998, 1999, 2001-2004, 2006-2017; South Asia Economic Focus Spring 2021 (PDF page 8); WDI metadata 2026"
+PAK,WDI 2026-12,1980,2025,07-01-1,06-30,Q,"IMF QNEA quarterly volumes after moving fiscal quarters to calendar quarters, RMSE 0.05, labels 2018-2024; WDI printed editions 1998, 1999, 2001-2004, 2006-2017; WDI metadata 2026"
+PLW,WDI 2026-12,2001,2025,10-01-1,09-30,P,Palau FY2018 Economic Review; WDI printed editions 2014-2017; WDI metadata 2026
+PRI,WDI 2026-12,1980,2025,07-01-1,06-30,O,"Puerto Rico Planning Board fiscal-year table 2015-2019, RMSE 0.001; Planning Board growth 1991-2003 in GAO-18-387, RMSE 0.003 (2.6 and 3.2 at the neighbouring labels); nominal GDP of fiscal 1985, 1990, 1995 and 2000 in ECLAC LC/MEX/L.646 equals the WDI level at the same label; WDI printed editions 2003, 2004, 2006-2017 (those of 1998, 1999, 2001 and 2002 list a calendar year); WDI metadata 2026"
+TON,WDI 2026-12,1982,2025,07-01-1,06-30,O,Reserve Bank of Tonga Annual Report 2018-19 Figure 1; Tonga Development Bank project report 1989; WDI printed editions 2014-2017; WDI metadata 2026
+WSM,WDI 2026-12,1980,1999,01-01,12-31,C,Series identical to the UN calendar-year series through 1994 and close to it to 1999; fiscal year ended 31 December before 1991 (World Bank report 1996)
+WSM,WDI 2026-12,2000,2003,,,U,WDI values equal the WEO series from label 2000; the reporting year of 2000-2003 is not documented
+WSM,WDI 2026-12,2004,2025,07-01-1,06-30,Q,"IMF QNEA quarterly volumes, RMSE 0.014, labels 2016-2023; WDI printed editions 2014-2017; WDI metadata 2026"
+NZL,WDI 2026-12,1980,2025,04-01,03-31+1,Q,"OECD output-based quarterly volumes, RMSE 0.0005, labels 1990-2024 (calendar 0.58); WDI printed editions 1999, 2001-2004, 2006-2015 state a fiscal year ending March 31 (those of 1998, 2016 and 2017 list a calendar year); Auer (2026), BIS Working Paper 1402, p. 42, dates labels 1970-2025. Current metadata state calendar year, which these sources contradict"
+NRU,WDI 2026-12,1980,2025,,,U,Only the 2026 metadata name the reporting year
+EGY,WDI 2026-12,1980,2025,07-01-1,06-30,Q,"IMF QNEA quarterly volumes, labels 2022-2023; WDI printed editions 1998, 1999, 2001, 2002, 2004, 2006-2017; WDI metadata 2026 (fiscal year for 1980 and after, calendar year for 1973-1979)"
+ETH,WDI 2026-12,1980,2025,07-08-1,07-07,P,"WDI printed editions 1999, 2001-2004, 2006-2017 (that of 1998 lists a calendar year); WDI metadata 2026"
+AFG,WDI 2026-12,2003,2025,,,U,"Editions disagree (calendar in 2002 and 2017, fiscal otherwise)"
+UGA,WDI 2026-12,1991,2025,07-01-1,06-30,P,"WDI printed editions 1998, 1999, 2001-2004, 2006-2017; WDI metadata 2026; quarterly test inconclusive (five years)"
+SSD,WDI 2026-12,2008,2025,07-01-1,06-30,P,WDI metadata 2026 only
+AUS,WDI 1991-09 to 2008-04,1962,2006,07-01,06-30+1,Q,"Vintage window test, 24 archived releases: year to June of the following year fits best in 18, the window one quarter later in 6"
+MUS,WDI 2003-04 to 2009-10,1982,2008,07-01-1,06-30,P,"Thirteen archived releases: growth equals the mean of two adjacent calendar years (RMSE 0.46 against 1.65 for the calendar year); WDI printed editions 2004, 2006-2009. The release of December 2026 uses calendar years: Statistics Mauritius, National Accounts of Mauritius 2010, p. 12; RMSE 0.32 against the UN series"
+AUS,UN AMA 2026-12,1971,2024,07-01,06-30+1,Q,"IMF QNEA quarterly volumes, RMSE 0.08"
+AUS,IMF WEO 2026-12,1980,2024,01-01,12-31,Q,"IMF QNEA quarterly volumes, RMSE 0.22"
+IND,UN AMA 2026-12,1990,2024,04-01,03-31+1,Q,"IMF QNEA quarterly volumes, RMSE 0.90 (labels 2007-2024); growth equals WDI in labels 1990-2019"
+IND,IMF WEO 2026-12,1990,2024,04-01,03-31+1,Q,"IMF QNEA quarterly volumes, RMSE 0.78 (labels 2007-2024); growth equals WDI in labels 1990-2019"
+IND,PWT 11.0,1990,2023,04-01,03-31+1,Q,"IMF QNEA quarterly volumes, RMSE 0.91 (labels 2007-2023); growth equals WDI in labels 1990-2019"
+AUS,PWT 11.0,1962,2023,07-01,06-30+1,Q,"IMF QNEA quarterly volumes, RMSE 0.08 (labels 1962-2023); equals the UN series"
+NZL,UN AMA 2026-12,1990,2024,04-01,03-31+1,Q,"OECD expenditure-based quarterly volumes, RMSE 0.07 (labels 1990-2024)"
+NZL,PWT 11.0,1990,2023,04-01,03-31+1,Q,"OECD expenditure-based quarterly volumes, RMSE 0.28 (labels 1990-2023; calendar 0.82)"
+NZL,IMF WEO 2026-12,1990,2024,01-01,12-31,Q,"OECD output-based quarterly volumes, RMSE 0.02 (labels 1990-2024)"
+WSM,UN AMA 2026-12,2016,2023,01-01,12-31,Q,"IMF QNEA quarterly volumes, RMSE 0.00 (labels 2016-2023)"
+WSM,IMF WEO 2026-12,2016,2023,07-01-1,06-30,Q,"IMF QNEA quarterly volumes, RMSE 0.00 (labels 2016-2023)"

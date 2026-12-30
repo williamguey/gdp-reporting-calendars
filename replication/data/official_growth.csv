@@ -1,0 +1,28 @@
+iso3,fy_printed,fy_end_year,fye,growth_pct,document,page,note
+PRI,2016,2016,06-30,-1.264,pr_jp_proyecciones_2020_2030,15,from levels 10324.70 to 10194.14 (1954 prices)
+PRI,2017,2017,06-30,-2.885,pr_jp_proyecciones_2020_2030,15,from levels 10194.14 to 9900.03
+PRI,2018,2018,06-30,-4.660,pr_jp_proyecciones_2020_2030,15,from levels 9900.03 to 9438.71
+PRI,2019,2019,06-30,1.188,pr_jp_proyecciones_2020_2030,15,from levels 9438.71 to 9550.81
+HTI,2016-2017,2017,09-30,2.510,hti_ihsi_2024,11,from levels 631631 to 647487 (2011-2012 prices)
+HTI,2017-2018,2018,09-30,1.668,hti_ihsi_2024,11,from levels 647487 to 658286
+HTI,2018-2019,2019,09-30,-1.685,hti_ihsi_2024,11,from levels 658286 to 647196
+HTI,2019-2020,2020,09-30,-3.343,hti_ihsi_2024,11,from levels 647196 to 625558
+FSM,FY2004,2004,09-30,-3.1,fsm_review_fy2018,24,text
+FSM,FY2007,2007,09-30,-1.8,fsm_review_fy2018,25,text
+FSM,FY2008,2008,09-30,-2.4,fsm_review_fy2018,25,text
+MHL,FY20,2020,09-30,-2.8,rmi_review_2024,12,text
+MHL,FY21,2021,09-30,1.1,rmi_review_2024,12,text
+MHL,FY22,2022,09-30,-0.7,rmi_review_2024,12,text
+TON,2008/09,2009,06-30,2.3,ton_rbt_ar2019,17,Figure 1 data labels
+TON,2009/10,2010,06-30,3.6,ton_rbt_ar2019,17,Figure 1 data labels
+TON,2010/11,2011,06-30,2.8,ton_rbt_ar2019,17,Figure 1 data labels
+TON,2011/12,2012,06-30,0.9,ton_rbt_ar2019,17,Figure 1 data labels
+TON,2012/13,2013,06-30,-3.1,ton_rbt_ar2019,17,Figure 1 data labels
+TON,2015/16,2016,06-30,4.9,ton_rbt_ar2019,17,Figure 1 data labels
+TON,2016/17,2017,06-30,5.4,ton_rbt_ar2019,17,Figure 1 data labels
+TON,2017/18,2018,06-30,0.2,ton_rbt_ar2019,17,Figure 1 data labels
+MMR,2019-20,2020,03-31,6.6,mmr_mem_june2024,11,Table; note states April-March fiscal year
+MMR,2020-21,2021,03-31,-9.0,mmr_mem_june2024,11,Table; note states April-March fiscal year
+MMR,2021-22,2022,03-31,-12.0,mmr_mem_june2024,11,Table; note states April-March fiscal year
+MMR,2022-23,2023,03-31,4.0,mmr_mem_june2024,11,Table; note states April-March fiscal year
+MMR,2023-24,2024,03-31,1.0,mmr_mem_june2024,11,Table; note states April-March fiscal year

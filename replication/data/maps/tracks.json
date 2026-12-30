@@ -1,0 +1,10 @@
+{
+  "file": "raw/ibtracs_all_v04r01/ibtracs.ALL.list.v04r01.csv",
+  "url": "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.ALL.list.v04r01.csv",
+  "retrieved_utc": "2026-12-23T03:15:57+00:00",
+  "bytes": "333393746",
+  "sha256": "c416cb2356a2939b7b0347a0cf74017a26b8d0fb0a03c62a54be8405afde0765",
+  "last_modified": "Sun, 20 Dec 2026 10:09:50 GMT",
+  "note": "IBTrACS v04r01 all storms",
+  "terms": "NOAA, public domain in the United States"
+}

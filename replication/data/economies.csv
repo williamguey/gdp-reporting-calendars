@@ -1,0 +1,93 @@
+iso3,name,region,income,basin,population_2015,fiscal_reporter
+ABW,Aruba,Latin America & Caribbean,High income,NA,107906,False
+ARE,United Arab Emirates,Middle East & North Africa,High income,NI,8505237,False
+ASM,American Samoa,East Asia & Pacific,High income,SP,52878,False
+ATG,Antigua and Barbuda,Latin America & Caribbean,High income,NA,89409,False
+AUS,Australia,East Asia & Pacific,High income,SI,23815995,True
+BGD,Bangladesh,South Asia,Lower middle income,NI,159383179,True
+BHS,"Bahamas, The",Latin America & Caribbean,High income,NA,385346,False
+BLZ,Belize,Latin America & Caribbean,Upper middle income,NA,356333,False
+BMU,Bermuda,North America,High income,NA,63464,False
+BRA,Brazil,Latin America & Caribbean,Upper middle income,SA,201675532,False
+BRB,Barbados,Latin America & Caribbean,High income,NA,278990,False
+CAN,Canada,North America,High income,NA,35704498,False
+CHN,China,East Asia & Pacific,Upper middle income,WP,1379860000,False
+COL,Colombia,Latin America & Caribbean,Upper middle income,NA,46969940,False
+COM,Comoros,Sub-Saharan Africa,Lower middle income,SI,726682,False
+CPV,Cabo Verde,Sub-Saharan Africa,Upper middle income,NA,512394,False
+CRI,Costa Rica,Latin America & Caribbean,High income,NA,4818038,False
+CUB,Cuba,Latin America & Caribbean,Upper middle income,NA,11275065,False
+CUW,Curaçao,Latin America & Caribbean,High income,NA,157980,False
+CYM,Cayman Islands,Latin America & Caribbean,High income,NA,61642,False
+DMA,Dominica,Latin America & Caribbean,Upper middle income,NA,70410,False
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,NA,10434829,False
+ETH,Ethiopia,Sub-Saharan Africa,Low income,NI,103867135,True
+FJI,Fiji,East Asia & Pacific,Upper middle income,SP,918578,False
+FSM,"Micronesia, Federated States of",East Asia & Pacific,Upper middle income,WP,108716,True
+GRD,Grenada,Latin America & Caribbean,Upper middle income,NA,114676,False
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,NA,15971743,False
+GUM,Guam,East Asia & Pacific,High income,WP,164905,False
+HKG,"Hong Kong SAR, China",East Asia & Pacific,High income,WP,7291300,False
+HND,Honduras,Latin America & Caribbean,Lower middle income,NA,9237305,False
+HTI,Haiti,Latin America & Caribbean,Lower middle income,NA,10523242,True
+IDN,Indonesia,East Asia & Pacific,Upper middle income,SI,261799249,False
+IND,India,South Asia,Lower middle income,NI,1328024498,True
+IRN,"Iran, Islamic Republic of",Middle East & North Africa,Upper middle income,NI,82619362,True
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,NA,2802534,False
+JPN,Japan,East Asia & Pacific,High income,WP,127141000,False
+KHM,Cambodia,East Asia & Pacific,Lower middle income,WP,15623251,False
+KNA,St. Kitts and Nevis,Latin America & Caribbean,High income,NA,47087,False
+KOR,Korea,East Asia & Pacific,High income,WP,51014947,False
+LAO,Lao PDR,East Asia & Pacific,Lower middle income,WP,6801645,False
+LCA,St. Lucia,Latin America & Caribbean,Upper middle income,NA,174905,False
+LKA,Sri Lanka,South Asia,Upper middle income,NI,20970000,False
+MAC,"Macao SAR, China",East Asia & Pacific,High income,WP,642900,False
+MAF,St. Martin (French part),Latin America & Caribbean,High income,NA,37369,False
+MDG,Madagascar,Sub-Saharan Africa,Low income,SI,25426702,False
+MDV,Maldives,South Asia,Upper middle income,NI,428154,False
+MEX,Mexico,Latin America & Caribbean,Upper middle income,EP,121072306,False
+MHL,Marshall Islands,East Asia & Pacific,Upper middle income,WP,48800,True
+MMR,Myanmar,East Asia & Pacific,Lower middle income,NI,51089056,True
+MNP,Northern Mariana Islands,East Asia & Pacific,High income,WP,51514,False
+MOZ,Mozambique,Sub-Saharan Africa,Low income,SI,26547572,False
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,SI,1262879,False
+MWI,Malawi,Sub-Saharan Africa,Low income,SI,17085587,False
+MYS,Malaysia,East Asia & Pacific,Upper middle income,WP,31232798,False
+NCL,New Caledonia,East Asia & Pacific,High income,SP,283168,False
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,NA,6149417,False
+NZL,New Zealand,East Asia & Pacific,High income,SP,4609400,True
+OMN,Oman,Middle East & North Africa,High income,NI,4184895,False
+PAK,Pakistan,Middle East & North Africa,Lower middle income,NI,217290883,True
+PAN,Panama,Latin America & Caribbean,High income,NA,3960035,False
+PHL,Philippines,East Asia & Pacific,Upper middle income,WP,105312992,False
+PLW,Palau,East Asia & Pacific,High income,WP,17770,True
+PNG,Papua New Guinea,East Asia & Pacific,Lower middle income,SP,8743246,False
+PRI,Puerto Rico (US),Latin America & Caribbean,High income,NA,3535167,True
+PRT,Portugal,Europe & Central Asia,High income,NA,10381838,False
+PYF,French Polynesia,East Asia & Pacific,High income,SP,277866,False
+RUS,Russian Federation,Europe & Central Asia,High income,WP,144640716,False
+SAU,Saudi Arabia,Middle East & North Africa,High income,NI,29816382,False
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,NA,14593331,False
+SGP,Singapore,East Asia & Pacific,High income,WP,5535002,False
+SLB,Solomon Islands,East Asia & Pacific,Lower middle income,SP,639415,False
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,EP,6183676,False
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,NI,13806963,False
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,SI,1142813,False
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,High income,NA,37471,False
+TCA,Turks and Caicos Islands,Latin America & Caribbean,High income,NA,36605,False
+THA,Thailand,East Asia & Pacific,Upper middle income,WP,70540795,False
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,SI,1205131,False
+TON,Tonga,East Asia & Pacific,Upper middle income,SP,106095,True
+TTO,Trinidad and Tobago,Latin America & Caribbean,High income,NA,1349667,False
+TUV,Tuvalu,East Asia & Pacific,Upper middle income,SP,10963,False
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,SI,52020962,False
+USA,United States,North America,High income,NA,321815121,False
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,NA,106960,False
+VEN,"Venezuela, República Bolivariana de",Latin America & Caribbean,Lower middle income,NA,30573972,False
+VIR,Virgin Islands (US),Latin America & Caribbean,High income,NA,107712,False
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,WP,92823254,False
+VUT,Vanuatu,East Asia & Pacific,Lower middle income,SP,266101,False
+WSM,Samoa,East Asia & Pacific,Upper middle income,SP,201782,True
+YEM,"Yemen, Republic of",Middle East & North Africa,Low income,NI,31159379,False
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,SI,56723537,False
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,SI,14399013,False

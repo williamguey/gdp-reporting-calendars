@@ -1,0 +1,26 @@
+{
+  "source": "Natural Earth 1:10m admin 0 countries, public domain",
+  "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries.zip",
+  "sourceSha": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+  "windows": {
+    "MARIA": [
+      -72,
+      12,
+      -58,
+      23
+    ],
+    "SIDR": [
+      78,
+      8,
+      99,
+      29
+    ],
+    "EVAN": [
+      172,
+      -24,
+      193,
+      -9
+    ]
+  },
+  "units": "longitude latitude degrees. For EVAN longitudes 172 to 193 across dateline. Each value is a list of [ADM0_A3,[[lon,lat],...]]. Exterior rings only."
+}

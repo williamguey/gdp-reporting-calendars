@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env
+raw/
+manuscript/
+replication/results/*
+!replication/results/evidence/
+!replication/results/label_by_database.csv
+!replication/results/database_against_wdi.csv
+!replication/results/published_index_check.csv
+!replication/results/published_gdp_labels.csv
